@@ -99,3 +99,80 @@
     font-size: 12px;
   }
 }
+
+/* =========================
+   NEW ITEM
+========================= */
+.new-item {
+  margin: 0 0 42px;
+  padding: 18px 20px 22px;
+  background: #fff6ed;
+  border-radius: 10px;
+}
+
+.new-item-label {
+  margin-bottom: 14px;
+  color: #ef7415;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.new-item-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.new-item-photo {
+  display: block;
+  width: 110px;
+  height: 110px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.new-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.new-item-info h2 {
+  margin: 0 0 7px;
+  color: #59391f;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.new-item-info p {
+  margin: 0 0 12px;
+  color: #805c40;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .new-item {
+    padding: 15px;
+    margin-bottom: 32px;
+  }
+
+  .new-item-content {
+    gap: 13px;
+  }
+
+  .new-item-photo {
+    width: 88px;
+    height: 88px;
+  }
+
+  .new-item-info h2 {
+    font-size: 15px;
+  }
+
+  .new-item-info p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
