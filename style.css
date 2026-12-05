@@ -181,15 +181,19 @@ footer { border-top: 1px solid #fff; text-align: center; padding: 19px 10px; col
   .social > span:not(.smallmark) { padding: 20px 0; }
   .tags { justify-content: center; }
 }
-/* しまなみめぐるのロゴだけ少し下げる */
+
+ /* しまなみめぐるのロゴだけ少し下げる */
 .social .shimanami-logo {
   transform: translateY(8px);
-  
+}
+
+/* トップ画像スライドショー */
 .hero-slider {
   position: relative;
   width: 100%;
   aspect-ratio: 1792 / 853;
   overflow: hidden;
+  border-radius: 15px;
 }
 
 .hero-slider img {
@@ -214,10 +218,7 @@ footer { border-top: 1px solid #fff; text-align: center; padding: 19px 10px; col
   0%, 40% {
     opacity: 1;
   }
-  50% {
-    opacity: 0;
-  }
-  90% {
+  50%, 90% {
     opacity: 0;
   }
   100% {
