@@ -35,3 +35,67 @@
  .item-arrow { padding-right:9px; font-size:17px; }
 }
 @media(max-width:380px) { .item-grid { grid-template-columns:1fr; } .item-name { font-size:15px; } }
+
+
+/* NEW ITEM */
+.new-item {
+  margin-bottom: 42px;
+  padding: 18px 0 24px;
+  border-bottom: 1px solid #e8d5bd;
+}
+
+.new-item-label {
+  margin-bottom: 14px;
+  color: #ef7415;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.new-item-content {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.new-item-photo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.new-item-info h2 {
+  margin: 0 0 8px;
+  color: #59391f;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.new-item-info p {
+  margin: 0 0 14px;
+  color: #59391f;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .new-item-content {
+    gap: 14px;
+  }
+
+  .new-item-photo {
+    width: 88px;
+    height: 88px;
+  }
+
+  .new-item-info h2 {
+    font-size: 16px;
+  }
+
+  .new-item-info p {
+    font-size: 12px;
+  }
+}
